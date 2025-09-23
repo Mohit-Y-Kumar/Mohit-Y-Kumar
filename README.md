@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Mohit-Y-Kumar
 - 👀 I’m interested in full stack development
-- 🌱 I’m currently learning mern stack
+- 🌱 I’m currently working on  mern stack projects
 - 💞️ I’m looking to collaborate on projects
 - 👀 I’m seeking internship in full stack development
 - 📫 How to reach me https://www.linkedin.com/in/mohit-kumar-a45801274/
