@@ -91,7 +91,7 @@ Sir Chhotu Ram Institute of Engineering and Technology, CCSU (Meerut)
 
 ## 🧠 Problem Solving
 
-- Solved **200+** problems on LeetCode
+- Solved **250+** problems on LeetCode
 - Solved **50+** problems on GeeksforGeeks
 
 [LeetCode](https://leetcode.com/u/MOHIT-KUMAR-YADAV/) · [GeeksforGeeks](https://www.geeksforgeeks.org/profile/my136rj9v?tab=activity)
